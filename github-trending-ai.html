@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GitHub Trending AI & Agent — 每日增量追踪</title>
-    <meta name="description" content="2026-12-10 每日追踪报告：GitHub 上新增 Star/Fork 最活跃的 AI、Agent、LLM 相关开源项目。">
-    <meta name="keywords" content="GitHub Trending, AI, Agent, LLM, Open Source, 2026-12-10">
+    <meta name="description" content="2026-12-11 每日追踪报告：GitHub 上新增 Star/Fork 最活跃的 AI、Agent、LLM 相关开源项目。">
+    <meta name="keywords" content="GitHub Trending, AI, Agent, LLM, Open Source, 2026-12-11">
     <meta name="author" content="Kimi Work">
-    <meta property="og:title" content="GitHub Trending AI · 2026-12-10">
-    <meta property="og:description" content="2026-12-10 每日追踪报告：GitHub 上新增 Star/Fork 最活跃的 AI、Agent、LLM 相关开源项目">
+    <meta property="og:title" content="GitHub Trending AI · 2026-12-11">
+    <meta property="og:description" content="2026-12-11 每日追踪报告：GitHub 上新增 Star/Fork 最活跃的 AI、Agent、LLM 相关开源项目">
     <meta property="og:type" content="website">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
@@ -128,7 +128,7 @@
         <h1>GitHub Trending AI & Agent</h1>
         <p>追踪 GitHub 上新增 Star/Fork 最活跃的 AI、Agent、LLM 相关开源项目</p>
         <div class="header-meta">
-            <div class="meta-item">📅 2026-12-10</div>
+            <div class="meta-item">📅 2026-12-11</div>
             <div class="meta-item">⚡ 增量追踪</div>
         </div>
     </header>
@@ -151,7 +151,8 @@
     <div class="date-selector">
         <label>📅 历史日期:</label>
         <select id="dateSelect" onchange="window.location.href='github-trending-ai-'+this.value+'.html'">
-            <option value="2026-12-10" selected>2026-12-10</option>
+            <option value="2026-12-11" selected>2026-12-11</option>
+<option value="2026-12-10">2026-12-10</option>
 <option value="2026-12-09">2026-12-09</option>
 <option value="2026-12-08">2026-12-08</option>
 <option value="2026-12-06">2026-12-06</option>
@@ -330,21 +331,21 @@
             <input type="text" id="searchInput" placeholder="搜索仓库名称、描述或语言..." oninput="applyFilters()">
         </div>
         <div class="filter-chips" id="filterChips">
-            <button class="chip active" data-filter="all" onclick="setFilter(this, 'all')">全部 <span class="count">70</span></button>
-            <button class="chip" data-filter="AI" onclick="setFilter(this, 'AI')">AI <span class="count">49</span></button>
-            <button class="chip" data-filter="agent" onclick="setFilter(this, 'agent')">agent <span class="count">35</span></button>
+            <button class="chip active" data-filter="all" onclick="setFilter(this, 'all')">全部 <span class="count">71</span></button>
+            <button class="chip" data-filter="AI" onclick="setFilter(this, 'AI')">AI <span class="count">50</span></button>
+            <button class="chip" data-filter="agent" onclick="setFilter(this, 'agent')">agent <span class="count">37</span></button>
             <button class="chip" data-filter="coding" onclick="setFilter(this, 'coding')">coding <span class="count">33</span></button>
-            <button class="chip" data-filter="Python" onclick="setFilter(this, 'Python')">Python <span class="count">24</span></button>
-            <button class="chip" data-filter="TypeScript" onclick="setFilter(this, 'TypeScript')">TypeScript <span class="count">20</span></button>
+            <button class="chip" data-filter="Python" onclick="setFilter(this, 'Python')">Python <span class="count">23</span></button>
+            <button class="chip" data-filter="TypeScript" onclick="setFilter(this, 'TypeScript')">TypeScript <span class="count">22</span></button>
             <button class="chip" data-filter="JavaScript" onclick="setFilter(this, 'JavaScript')">JavaScript <span class="count">7</span></button>
         </div>
     </div>
 
     <div class="stats-panel" id="statsPanel">
-        <div class="stat-card"><div class="stat-value">70</div><div class="stat-label">项目总数</div></div>
-        <div class="stat-card"><div class="stat-value">63</div><div class="stat-label">新增项目</div></div>
-        <div class="stat-card"><div class="stat-value">232.0k</div><div class="stat-label">总新增 Star</div></div>
-        <div class="stat-card"><div class="stat-value">12</div><div class="stat-label">语言种类</div></div>
+        <div class="stat-card"><div class="stat-value">71</div><div class="stat-label">项目总数</div></div>
+        <div class="stat-card"><div class="stat-value">66</div><div class="stat-label">新增项目</div></div>
+        <div class="stat-card"><div class="stat-value">489.2k</div><div class="stat-label">总新增 Star</div></div>
+        <div class="stat-card"><div class="stat-value">13</div><div class="stat-label">语言种类</div></div>
     </div>
 
     <div class="tabs">
@@ -368,123 +369,123 @@
                 <span class="badge">新增 Star / Fork 统计</span>
             </div>
             <div class="cards-grid" id="todayGrid">
-    <a href="https://github.com/pbakaus/impeccable" target="_blank" class="card" data-tags="agent AI coding" data-lang="Rust" data-name="impeccable">
+    <a href="https://github.com/ultraworkers/claw-code" target="_blank" class="card" data-tags="agent AI codex coding" data-lang="Rust" data-name="claw-code">
         <div class="card-header">
             <div class="card-rank top1">1</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag tag-coding">coding</span></div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span></div>
         </div>
-        <div class="card-name"><span class="owner">pbakaus</span><span class="slash">/</span><span class="repo">impeccable</span></div>
-        <div class="card-desc">The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</div>
+        <div class="card-name"><span class="owner">ultraworkers</span><span class="slash">/</span><span class="repo">claw-code</span></div>
+        <div class="card-desc">An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +124.7k</span>
-            <span class="delta-forks">🔀 +7.6k</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +194.6k</span>
+            <span class="delta-forks">🔀 +106.8k</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">124.7k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">7.6k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">194.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">106.8k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#dea584"></span>Rust</div>
         </div>
     </a>
-    <a href="https://github.com/koala73/worldmonitor" target="_blank" class="card" data-tags="MCP" data-lang="TypeScript" data-name="worldmonitor">
+    <a href="https://github.com/rasbt/LLMs-from-scratch" target="_blank" class="card" data-tags="AI" data-lang="Jupyter Notebook" data-name="LLMs-from-scratch">
         <div class="card-header">
             <div class="card-rank top2">2</div>
-            <div class="card-tags"><span class="tag ">MCP</span></div>
+            <div class="card-tags"><span class="tag tag-ai">AI</span></div>
         </div>
-        <div class="card-name"><span class="owner">koala73</span><span class="slash">/</span><span class="repo">worldmonitor</span></div>
-        <div class="card-desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</div>
+        <div class="card-name"><span class="owner">rasbt</span><span class="slash">/</span><span class="repo">LLMs-from-scratch</span></div>
+        <div class="card-desc">Implement a ChatGPT-like LLM in PyTorch from scratch, step by step</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +91.9k</span>
-            <span class="delta-forks">🔀 +14.4k</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +109.8k</span>
+            <span class="delta-forks">🔀 +17.0k</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">91.9k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">14.4k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">109.8k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">17.0k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#6b7280"></span>Jupyter Notebook</div>
+        </div>
+    </a>
+    <a href="https://github.com/lobehub/lobehub" target="_blank" class="card" data-tags="agent" data-lang="TypeScript" data-name="lobehub">
+        <div class="card-header">
+            <div class="card-rank top3">3</div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span></div>
+        </div>
+        <div class="card-name"><span class="owner">lobehub</span><span class="slash">/</span><span class="repo">lobehub</span></div>
+        <div class="card-desc">🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +86.6k</span>
+            <span class="delta-forks">🔀 +16.4k</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">86.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">16.4k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
+        </div>
+    </a>
+    <a href="https://github.com/ruvnet/ruflo" target="_blank" class="card" data-tags="agent AI codex coding memory automation" data-lang="TypeScript" data-name="ruflo">
+        <div class="card-header">
+            <div class="card-rank">4</div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">memory</span><span class="tag ">automation</span></div>
+        </div>
+        <div class="card-name"><span class="owner">ruvnet</span><span class="slash">/</span><span class="repo">ruflo</span></div>
+        <div class="card-desc">🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +84.1k</span>
+            <span class="delta-forks">🔀 +9.9k</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">84.1k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">9.9k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
         </div>
     </a>
     <a href="https://github.com/morluto/rea" target="_blank" class="card" data-tags="NEW" data-lang="TypeScript" data-name="rea">
         <div class="card-header">
-            <div class="card-rank top3">3</div>
+            <div class="card-rank">5</div>
             <div class="card-tags"><span class="tag tag-new">NEW</span></div>
         </div>
         <div class="card-name"><span class="owner">morluto</span><span class="slash">/</span><span class="repo">rea</span></div>
         <div class="card-desc">Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +1.3k</span>
-            <span class="delta-forks">🔀 +207</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +1.1k</span>
+            <span class="delta-forks">🔀 +172</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">495.0k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">119.2k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">496.0k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">119.3k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
         </div>
     </a>
     <a href="https://github.com/mattpocock/skills" target="_blank" class="card" data-tags="agent AI skill" data-lang="Shell" data-name="skills">
         <div class="card-header">
-            <div class="card-rank">4</div>
+            <div class="card-rank">6</div>
             <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">skill</span></div>
         </div>
         <div class="card-name"><span class="owner">mattpocock</span><span class="slash">/</span><span class="repo">skills</span></div>
         <div class="card-desc">Skills for Real Engineers. Straight from my .agents directory.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +919</span>
-            <span class="delta-forks">🔀 +91</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +809</span>
+            <span class="delta-forks">🔀 +88</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">343.8k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">29.2k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">344.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">29.3k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#89e051"></span>Shell</div>
         </div>
     </a>
-    <a href="https://github.com/affaan-m/ECC" target="_blank" class="card" data-tags="agent AI codex coding memory skill" data-lang="JavaScript" data-name="ECC">
-        <div class="card-header">
-            <div class="card-rank">5</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">memory</span><span class="tag ">skill</span></div>
-        </div>
-        <div class="card-name"><span class="owner">affaan-m</span><span class="slash">/</span><span class="repo">ECC</span></div>
-        <div class="card-desc">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +836</span>
-            <span class="delta-forks">🔀 +132</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">320.4k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">46.9k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" class="card" data-tags="agent MCP coding" data-lang="TypeScript" data-name="chrome-devtools-mcp">
-        <div class="card-header">
-            <div class="card-rank">6</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag ">MCP</span><span class="tag tag-coding">coding</span></div>
-        </div>
-        <div class="card-name"><span class="owner">ChromeDevTools</span><span class="slash">/</span><span class="repo">chrome-devtools-mcp</span></div>
-        <div class="card-desc">Chrome DevTools for coding agents</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +834</span>
-            <span class="delta-forks">🔀 +56</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">63.1k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">5.3k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" class="card" data-tags="agent coding" data-lang="N/A" data-name="awesome-design-md">
+    <a href="https://github.com/NousResearch/hermes-agent" target="_blank" class="card" data-tags="agent" data-lang="Python" data-name="hermes-agent">
         <div class="card-header">
             <div class="card-rank">7</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-coding">coding</span></div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span></div>
         </div>
-        <div class="card-name"><span class="owner">VoltAgent</span><span class="slash">/</span><span class="repo">awesome-design-md</span></div>
-        <div class="card-desc">A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</div>
+        <div class="card-name"><span class="owner">NousResearch</span><span class="slash">/</span><span class="repo">hermes-agent</span></div>
+        <div class="card-desc">The agent that grows with you</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +738</span>
-            <span class="delta-forks">🔀 +64</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +683</span>
+            <span class="delta-forks">🔀 +193</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">138.3k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.1k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#6b7280"></span>N/A</div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">270.4k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">61.8k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
     <a href="https://github.com/DietrichGebert/ponytail" target="_blank" class="card" data-tags="agent AI coding" data-lang="JavaScript" data-name="ponytail">
@@ -495,132 +496,132 @@
         <div class="card-name"><span class="owner">DietrichGebert</span><span class="slash">/</span><span class="repo">ponytail</span></div>
         <div class="card-desc">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +731</span>
-            <span class="delta-forks">🔀 +66</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +664</span>
+            <span class="delta-forks">🔀 +60</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">208.0k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">208.7k</span></div>
             <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">12.1k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
         </div>
     </a>
-    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" class="card" data-tags="AI skill" data-lang="Python" data-name="ui-ux-pro-max-skill">
+    <a href="https://github.com/affaan-m/ECC" target="_blank" class="card" data-tags="agent AI codex coding memory skill" data-lang="JavaScript" data-name="ECC">
         <div class="card-header">
             <div class="card-rank">9</div>
-            <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">skill</span></div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">memory</span><span class="tag ">skill</span></div>
         </div>
-        <div class="card-name"><span class="owner">nextlevelbuilder</span><span class="slash">/</span><span class="repo">ui-ux-pro-max-skill</span></div>
-        <div class="card-desc">An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</div>
+        <div class="card-name"><span class="owner">affaan-m</span><span class="slash">/</span><span class="repo">ECC</span></div>
+        <div class="card-desc">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +613</span>
-            <span class="delta-forks">🔀 +50</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +624</span>
+            <span class="delta-forks">🔀 +86</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">161.8k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">17.0k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">321.0k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">47.0k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
+        </div>
+    </a>
+    <a href="https://github.com/koala73/worldmonitor" target="_blank" class="card" data-tags="MCP" data-lang="TypeScript" data-name="worldmonitor">
+        <div class="card-header">
+            <div class="card-rank">10</div>
+            <div class="card-tags"><span class="tag ">MCP</span></div>
+        </div>
+        <div class="card-name"><span class="owner">koala73</span><span class="slash">/</span><span class="repo">worldmonitor</span></div>
+        <div class="card-desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +615</span>
+            <span class="delta-forks">🔀 +113</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">92.5k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">14.5k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
+        </div>
+    </a>
+    <a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" class="card" data-tags="agent coding" data-lang="N/A" data-name="awesome-design-md">
+        <div class="card-header">
+            <div class="card-rank">11</div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-coding">coding</span></div>
+        </div>
+        <div class="card-name"><span class="owner">VoltAgent</span><span class="slash">/</span><span class="repo">awesome-design-md</span></div>
+        <div class="card-desc">A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +592</span>
+            <span class="delta-forks">🔀 +45</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">138.9k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.1k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#6b7280"></span>N/A</div>
         </div>
     </a>
     <a href="https://github.com/obra/superpowers" target="_blank" class="card" data-tags="agent skill" data-lang="Shell" data-name="superpowers">
         <div class="card-header">
-            <div class="card-rank">10</div>
+            <div class="card-rank">12</div>
             <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag ">skill</span></div>
         </div>
         <div class="card-name"><span class="owner">obra</span><span class="slash">/</span><span class="repo">superpowers</span></div>
         <div class="card-desc">An agentic skills framework &amp; software development methodology that works.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +572</span>
-            <span class="delta-forks">🔀 +40</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +516</span>
+            <span class="delta-forks">🔀 +63</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">335.6k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">336.1k</span></div>
             <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">30.0k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#89e051"></span>Shell</div>
         </div>
     </a>
-    <a href="https://github.com/anthropics/skills" target="_blank" class="card" data-tags="agent skill" data-lang="Python" data-name="skills">
+    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" class="card" data-tags="AI skill" data-lang="Python" data-name="ui-ux-pro-max-skill">
         <div class="card-header">
-            <div class="card-rank">11</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag ">skill</span></div>
+            <div class="card-rank">13</div>
+            <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">skill</span></div>
         </div>
-        <div class="card-name"><span class="owner">anthropics</span><span class="slash">/</span><span class="repo">skills</span></div>
-        <div class="card-desc">Public repository for Agent Skills</div>
+        <div class="card-name"><span class="owner">nextlevelbuilder</span><span class="slash">/</span><span class="repo">ui-ux-pro-max-skill</span></div>
+        <div class="card-desc">An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +528</span>
-            <span class="delta-forks">🔀 +44</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +502</span>
+            <span class="delta-forks">🔀 +54</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">206.5k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">24.2k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">162.3k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">17.0k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
     <a href="https://github.com/Graphify-Labs/graphify" target="_blank" class="card" data-tags="AI codex coding skill" data-lang="Python" data-name="graphify">
         <div class="card-header">
-            <div class="card-rank">12</div>
+            <div class="card-rank">14</div>
             <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">skill</span></div>
         </div>
         <div class="card-name"><span class="owner">Graphify-Labs</span><span class="slash">/</span><span class="repo">graphify</span></div>
         <div class="card-desc">Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +521</span>
-            <span class="delta-forks">🔀 +69</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +447</span>
+            <span class="delta-forks">🔀 +41</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">159.2k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.3k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">159.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.4k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
     <a href="https://github.com/heygen-com/hyperframes" target="_blank" class="card" data-tags="AI codex coding" data-lang="TypeScript" data-name="hyperframes">
         <div class="card-header">
-            <div class="card-rank">13</div>
+            <div class="card-rank">15</div>
             <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span></div>
         </div>
         <div class="card-name"><span class="owner">heygen-com</span><span class="slash">/</span><span class="repo">hyperframes</span></div>
         <div class="card-desc">Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +504</span>
-            <span class="delta-forks">🔀 +60</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +431</span>
+            <span class="delta-forks">🔀 +63</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">98.1k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">98.5k</span></div>
             <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">9.4k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/Leonxlnx/taste-skill" target="_blank" class="card" data-tags="agent AI coding skill" data-lang="JavaScript" data-name="taste-skill">
-        <div class="card-header">
-            <div class="card-rank">14</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag tag-coding">coding</span><span class="tag ">skill</span></div>
-        </div>
-        <div class="card-name"><span class="owner">Leonxlnx</span><span class="slash">/</span><span class="repo">taste-skill</span></div>
-        <div class="card-desc">Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +495</span>
-            <span class="delta-forks">🔀 +35</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">127.7k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">8.7k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/NousResearch/hermes-agent" target="_blank" class="card" data-tags="agent" data-lang="Python" data-name="hermes-agent">
-        <div class="card-header">
-            <div class="card-rank">15</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span></div>
-        </div>
-        <div class="card-name"><span class="owner">NousResearch</span><span class="slash">/</span><span class="repo">hermes-agent</span></div>
-        <div class="card-desc">The agent that grows with you</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +379</span>
-            <span class="delta-forks">🔀 +140</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">269.8k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">61.6k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
             </div>
@@ -632,123 +633,123 @@
                 <span class="badge week">本周汇总</span>
             </div>
             <div class="cards-grid" id="weekGrid">
-    <a href="https://github.com/pbakaus/impeccable" target="_blank" class="card" data-tags="agent AI coding" data-lang="Rust" data-name="impeccable">
+    <a href="https://github.com/ultraworkers/claw-code" target="_blank" class="card" data-tags="agent AI codex coding" data-lang="Rust" data-name="claw-code">
         <div class="card-header">
             <div class="card-rank top1">1</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag tag-coding">coding</span></div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span></div>
         </div>
-        <div class="card-name"><span class="owner">pbakaus</span><span class="slash">/</span><span class="repo">impeccable</span></div>
-        <div class="card-desc">The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</div>
+        <div class="card-name"><span class="owner">ultraworkers</span><span class="slash">/</span><span class="repo">claw-code</span></div>
+        <div class="card-desc">An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +124.7k</span>
-            <span class="delta-forks">🔀 +7.6k</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +194.6k</span>
+            <span class="delta-forks">🔀 +106.8k</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">124.7k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">7.6k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">194.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">106.8k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#dea584"></span>Rust</div>
         </div>
     </a>
-    <a href="https://github.com/koala73/worldmonitor" target="_blank" class="card" data-tags="MCP" data-lang="TypeScript" data-name="worldmonitor">
+    <a href="https://github.com/rasbt/LLMs-from-scratch" target="_blank" class="card" data-tags="AI" data-lang="Jupyter Notebook" data-name="LLMs-from-scratch">
         <div class="card-header">
             <div class="card-rank top2">2</div>
-            <div class="card-tags"><span class="tag ">MCP</span></div>
+            <div class="card-tags"><span class="tag tag-ai">AI</span></div>
         </div>
-        <div class="card-name"><span class="owner">koala73</span><span class="slash">/</span><span class="repo">worldmonitor</span></div>
-        <div class="card-desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</div>
+        <div class="card-name"><span class="owner">rasbt</span><span class="slash">/</span><span class="repo">LLMs-from-scratch</span></div>
+        <div class="card-desc">Implement a ChatGPT-like LLM in PyTorch from scratch, step by step</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +91.9k</span>
-            <span class="delta-forks">🔀 +14.4k</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +109.8k</span>
+            <span class="delta-forks">🔀 +17.0k</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">91.9k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">14.4k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">109.8k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">17.0k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#6b7280"></span>Jupyter Notebook</div>
+        </div>
+    </a>
+    <a href="https://github.com/lobehub/lobehub" target="_blank" class="card" data-tags="agent" data-lang="TypeScript" data-name="lobehub">
+        <div class="card-header">
+            <div class="card-rank top3">3</div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span></div>
+        </div>
+        <div class="card-name"><span class="owner">lobehub</span><span class="slash">/</span><span class="repo">lobehub</span></div>
+        <div class="card-desc">🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +86.6k</span>
+            <span class="delta-forks">🔀 +16.4k</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">86.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">16.4k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
+        </div>
+    </a>
+    <a href="https://github.com/ruvnet/ruflo" target="_blank" class="card" data-tags="agent AI codex coding memory automation" data-lang="TypeScript" data-name="ruflo">
+        <div class="card-header">
+            <div class="card-rank">4</div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">memory</span><span class="tag ">automation</span></div>
+        </div>
+        <div class="card-name"><span class="owner">ruvnet</span><span class="slash">/</span><span class="repo">ruflo</span></div>
+        <div class="card-desc">🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +84.1k</span>
+            <span class="delta-forks">🔀 +9.9k</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">84.1k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">9.9k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
         </div>
     </a>
     <a href="https://github.com/morluto/rea" target="_blank" class="card" data-tags="NEW" data-lang="TypeScript" data-name="rea">
         <div class="card-header">
-            <div class="card-rank top3">3</div>
+            <div class="card-rank">5</div>
             <div class="card-tags"><span class="tag tag-new">NEW</span></div>
         </div>
         <div class="card-name"><span class="owner">morluto</span><span class="slash">/</span><span class="repo">rea</span></div>
         <div class="card-desc">Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +1.3k</span>
-            <span class="delta-forks">🔀 +207</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +1.1k</span>
+            <span class="delta-forks">🔀 +172</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">495.0k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">119.2k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">496.0k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">119.3k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
         </div>
     </a>
     <a href="https://github.com/mattpocock/skills" target="_blank" class="card" data-tags="agent AI skill" data-lang="Shell" data-name="skills">
         <div class="card-header">
-            <div class="card-rank">4</div>
+            <div class="card-rank">6</div>
             <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">skill</span></div>
         </div>
         <div class="card-name"><span class="owner">mattpocock</span><span class="slash">/</span><span class="repo">skills</span></div>
         <div class="card-desc">Skills for Real Engineers. Straight from my .agents directory.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +919</span>
-            <span class="delta-forks">🔀 +91</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +809</span>
+            <span class="delta-forks">🔀 +88</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">343.8k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">29.2k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">344.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">29.3k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#89e051"></span>Shell</div>
         </div>
     </a>
-    <a href="https://github.com/affaan-m/ECC" target="_blank" class="card" data-tags="agent AI codex coding memory skill" data-lang="JavaScript" data-name="ECC">
-        <div class="card-header">
-            <div class="card-rank">5</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">memory</span><span class="tag ">skill</span></div>
-        </div>
-        <div class="card-name"><span class="owner">affaan-m</span><span class="slash">/</span><span class="repo">ECC</span></div>
-        <div class="card-desc">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +836</span>
-            <span class="delta-forks">🔀 +132</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">320.4k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">46.9k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" class="card" data-tags="agent MCP coding" data-lang="TypeScript" data-name="chrome-devtools-mcp">
-        <div class="card-header">
-            <div class="card-rank">6</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag ">MCP</span><span class="tag tag-coding">coding</span></div>
-        </div>
-        <div class="card-name"><span class="owner">ChromeDevTools</span><span class="slash">/</span><span class="repo">chrome-devtools-mcp</span></div>
-        <div class="card-desc">Chrome DevTools for coding agents</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +834</span>
-            <span class="delta-forks">🔀 +56</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">63.1k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">5.3k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" class="card" data-tags="agent coding" data-lang="N/A" data-name="awesome-design-md">
+    <a href="https://github.com/NousResearch/hermes-agent" target="_blank" class="card" data-tags="agent" data-lang="Python" data-name="hermes-agent">
         <div class="card-header">
             <div class="card-rank">7</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-coding">coding</span></div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span></div>
         </div>
-        <div class="card-name"><span class="owner">VoltAgent</span><span class="slash">/</span><span class="repo">awesome-design-md</span></div>
-        <div class="card-desc">A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</div>
+        <div class="card-name"><span class="owner">NousResearch</span><span class="slash">/</span><span class="repo">hermes-agent</span></div>
+        <div class="card-desc">The agent that grows with you</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +738</span>
-            <span class="delta-forks">🔀 +64</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +683</span>
+            <span class="delta-forks">🔀 +193</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">138.3k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.1k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#6b7280"></span>N/A</div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">270.4k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">61.8k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
     <a href="https://github.com/DietrichGebert/ponytail" target="_blank" class="card" data-tags="agent AI coding" data-lang="JavaScript" data-name="ponytail">
@@ -759,132 +760,132 @@
         <div class="card-name"><span class="owner">DietrichGebert</span><span class="slash">/</span><span class="repo">ponytail</span></div>
         <div class="card-desc">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +731</span>
-            <span class="delta-forks">🔀 +66</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +664</span>
+            <span class="delta-forks">🔀 +60</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">208.0k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">208.7k</span></div>
             <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">12.1k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
         </div>
     </a>
-    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" class="card" data-tags="AI skill" data-lang="Python" data-name="ui-ux-pro-max-skill">
+    <a href="https://github.com/affaan-m/ECC" target="_blank" class="card" data-tags="agent AI codex coding memory skill" data-lang="JavaScript" data-name="ECC">
         <div class="card-header">
             <div class="card-rank">9</div>
-            <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">skill</span></div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">memory</span><span class="tag ">skill</span></div>
         </div>
-        <div class="card-name"><span class="owner">nextlevelbuilder</span><span class="slash">/</span><span class="repo">ui-ux-pro-max-skill</span></div>
-        <div class="card-desc">An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</div>
+        <div class="card-name"><span class="owner">affaan-m</span><span class="slash">/</span><span class="repo">ECC</span></div>
+        <div class="card-desc">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +613</span>
-            <span class="delta-forks">🔀 +50</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +624</span>
+            <span class="delta-forks">🔀 +86</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">161.8k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">17.0k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">321.0k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">47.0k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
+        </div>
+    </a>
+    <a href="https://github.com/koala73/worldmonitor" target="_blank" class="card" data-tags="MCP" data-lang="TypeScript" data-name="worldmonitor">
+        <div class="card-header">
+            <div class="card-rank">10</div>
+            <div class="card-tags"><span class="tag ">MCP</span></div>
+        </div>
+        <div class="card-name"><span class="owner">koala73</span><span class="slash">/</span><span class="repo">worldmonitor</span></div>
+        <div class="card-desc">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +615</span>
+            <span class="delta-forks">🔀 +113</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">92.5k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">14.5k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
+        </div>
+    </a>
+    <a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" class="card" data-tags="agent coding" data-lang="N/A" data-name="awesome-design-md">
+        <div class="card-header">
+            <div class="card-rank">11</div>
+            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-coding">coding</span></div>
+        </div>
+        <div class="card-name"><span class="owner">VoltAgent</span><span class="slash">/</span><span class="repo">awesome-design-md</span></div>
+        <div class="card-desc">A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</div>
+        <div class="card-delta">
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +592</span>
+            <span class="delta-forks">🔀 +45</span>
+        </div>
+        <div class="card-stats">
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">138.9k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.1k</span></div>
+            <div class="stat lang"><span class="lang-dot" style="background:#6b7280"></span>N/A</div>
         </div>
     </a>
     <a href="https://github.com/obra/superpowers" target="_blank" class="card" data-tags="agent skill" data-lang="Shell" data-name="superpowers">
         <div class="card-header">
-            <div class="card-rank">10</div>
+            <div class="card-rank">12</div>
             <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag ">skill</span></div>
         </div>
         <div class="card-name"><span class="owner">obra</span><span class="slash">/</span><span class="repo">superpowers</span></div>
         <div class="card-desc">An agentic skills framework &amp; software development methodology that works.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +572</span>
-            <span class="delta-forks">🔀 +40</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +516</span>
+            <span class="delta-forks">🔀 +63</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">335.6k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">336.1k</span></div>
             <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">30.0k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#89e051"></span>Shell</div>
         </div>
     </a>
-    <a href="https://github.com/anthropics/skills" target="_blank" class="card" data-tags="agent skill" data-lang="Python" data-name="skills">
+    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" class="card" data-tags="AI skill" data-lang="Python" data-name="ui-ux-pro-max-skill">
         <div class="card-header">
-            <div class="card-rank">11</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag ">skill</span></div>
+            <div class="card-rank">13</div>
+            <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">skill</span></div>
         </div>
-        <div class="card-name"><span class="owner">anthropics</span><span class="slash">/</span><span class="repo">skills</span></div>
-        <div class="card-desc">Public repository for Agent Skills</div>
+        <div class="card-name"><span class="owner">nextlevelbuilder</span><span class="slash">/</span><span class="repo">ui-ux-pro-max-skill</span></div>
+        <div class="card-desc">An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +528</span>
-            <span class="delta-forks">🔀 +44</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +502</span>
+            <span class="delta-forks">🔀 +54</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">206.5k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">24.2k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">162.3k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">17.0k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
     <a href="https://github.com/Graphify-Labs/graphify" target="_blank" class="card" data-tags="AI codex coding skill" data-lang="Python" data-name="graphify">
         <div class="card-header">
-            <div class="card-rank">12</div>
+            <div class="card-rank">14</div>
             <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span><span class="tag ">skill</span></div>
         </div>
         <div class="card-name"><span class="owner">Graphify-Labs</span><span class="slash">/</span><span class="repo">graphify</span></div>
         <div class="card-desc">Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +521</span>
-            <span class="delta-forks">🔀 +69</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +447</span>
+            <span class="delta-forks">🔀 +41</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">159.2k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.3k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">159.6k</span></div>
+            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">15.4k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
     <a href="https://github.com/heygen-com/hyperframes" target="_blank" class="card" data-tags="AI codex coding" data-lang="TypeScript" data-name="hyperframes">
         <div class="card-header">
-            <div class="card-rank">13</div>
+            <div class="card-rank">15</div>
             <div class="card-tags"><span class="tag tag-ai">AI</span><span class="tag ">codex</span><span class="tag tag-coding">coding</span></div>
         </div>
         <div class="card-name"><span class="owner">heygen-com</span><span class="slash">/</span><span class="repo">hyperframes</span></div>
         <div class="card-desc">Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</div>
         <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +504</span>
-            <span class="delta-forks">🔀 +60</span>
+            <span class="delta-stars" style="color:var(--accent-green)">▲ +431</span>
+            <span class="delta-forks">🔀 +63</span>
         </div>
         <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">98.1k</span></div>
+            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">98.5k</span></div>
             <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">9.4k</span></div>
             <div class="stat lang"><span class="lang-dot" style="background:#2b7489"></span>TypeScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/Leonxlnx/taste-skill" target="_blank" class="card" data-tags="agent AI coding skill" data-lang="JavaScript" data-name="taste-skill">
-        <div class="card-header">
-            <div class="card-rank">14</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span><span class="tag tag-ai">AI</span><span class="tag tag-coding">coding</span><span class="tag ">skill</span></div>
-        </div>
-        <div class="card-name"><span class="owner">Leonxlnx</span><span class="slash">/</span><span class="repo">taste-skill</span></div>
-        <div class="card-desc">Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +495</span>
-            <span class="delta-forks">🔀 +35</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">127.7k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">8.7k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#f1e05a"></span>JavaScript</div>
-        </div>
-    </a>
-    <a href="https://github.com/NousResearch/hermes-agent" target="_blank" class="card" data-tags="agent" data-lang="Python" data-name="hermes-agent">
-        <div class="card-header">
-            <div class="card-rank">15</div>
-            <div class="card-tags"><span class="tag tag-agent">agent</span></div>
-        </div>
-        <div class="card-name"><span class="owner">NousResearch</span><span class="slash">/</span><span class="repo">hermes-agent</span></div>
-        <div class="card-desc">The agent that grows with you</div>
-        <div class="card-delta">
-            <span class="delta-stars" style="color:var(--accent-green)">▲ +379</span>
-            <span class="delta-forks">🔀 +140</span>
-        </div>
-        <div class="card-stats">
-            <div class="stat stars"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span class="stat-value">269.8k</span></div>
-            <div class="stat forks"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 3a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V5a2 2 0 00-2-2H7z"/><path d="M12 12v.01"/></svg><span class="stat-value">61.6k</span></div>
-            <div class="stat lang"><span class="lang-dot" style="background:#3572A5"></span>Python</div>
         </div>
     </a>
             </div>
@@ -893,7 +894,7 @@
 
     <footer class="footer">
         <p>数据来源 GitHub API · 增量 = 今日 - 昨日 · 每周日汇总本周</p>
-        <p>生成时间 2026-12-10 · 由 Kimi Work 自动化生成</p>
+        <p>生成时间 2026-12-11 · 由 Kimi Work 自动化生成</p>
     </footer>
 
     <script>
@@ -957,7 +958,7 @@
                     const opt = document.createElement('option');
                     opt.value = d;
                     opt.textContent = d;
-                    if (d === '2026-12-10') opt.selected = true;
+                    if (d === '2026-12-11') opt.selected = true;
                     select.appendChild(opt);
                 });
             } catch (e) {}
