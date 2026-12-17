@@ -46078,5 +46078,283 @@
       "stars": 194425,
       "forks": 106682
     }
+  },
+  "2026-12-17": {
+    "mattpocock/skills": {
+      "stars": 350692,
+      "forks": 29733
+    },
+    "heygen-com/hyperframes": {
+      "stars": 109557,
+      "forks": 10202
+    },
+    "morluto/rea": {
+      "stars": 502795,
+      "forks": 120384
+    },
+    "DietrichGebert/ponytail": {
+      "stars": 215309,
+      "forks": 12624
+    },
+    "obra/superpowers": {
+      "stars": 339695,
+      "forks": 30251
+    },
+    "VoltAgent/awesome-design-md": {
+      "stars": 141952,
+      "forks": 15340
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "stars": 164938,
+      "forks": 17297
+    },
+    "affaan-m/ECC": {
+      "stars": 324298,
+      "forks": 47418
+    },
+    "NousResearch/hermes-agent": {
+      "stars": 273891,
+      "forks": 62524
+    },
+    "Graphify-Labs/graphify": {
+      "stars": 162093,
+      "forks": 15654
+    },
+    "Leonxlnx/taste-skill": {
+      "stars": 130311,
+      "forks": 8838
+    },
+    "anthropics/skills": {
+      "stars": 209034,
+      "forks": 24471
+    },
+    "Panniantong/Agent-Reach": {
+      "stars": 121691,
+      "forks": 11045
+    },
+    "anomalyco/opencode": {
+      "stars": 233865,
+      "forks": 32132
+    },
+    "firecrawl/firecrawl": {
+      "stars": 221369,
+      "forks": 11642
+    },
+    "farion1231/cc-switch": {
+      "stars": 162109,
+      "forks": 10523
+    },
+    "garrytan/gstack": {
+      "stars": 144626,
+      "forks": 21455
+    },
+    "paperclipai/paperclip": {
+      "stars": 122657,
+      "forks": 20487
+    },
+    "cheaper-inference/OmniRoute": {
+      "stars": 94680,
+      "forks": 15076
+    },
+    "diegosouzapw/OmniRoute": {
+      "stars": 94680,
+      "forks": 15076
+    },
+    "JuliusBrussee/caveman": {
+      "stars": 127266,
+      "forks": 7450
+    },
+    "career-ops-hq/career-ops": {
+      "stars": 89175,
+      "forks": 16185
+    },
+    "addyosmani/agent-skills": {
+      "stars": 125470,
+      "forks": 13078
+    },
+    "github/spec-kit": {
+      "stars": 156048,
+      "forks": 13997
+    },
+    "Comfy-Org/ComfyUI": {
+      "stars": 151758,
+      "forks": 18265
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "stars": 149571,
+      "forks": 24168
+    },
+    "ggml-org/llama.cpp": {
+      "stars": 139578,
+      "forks": 27334
+    },
+    "openai/codex": {
+      "stars": 138938,
+      "forks": 21979
+    },
+    "earendil-works/pi": {
+      "stars": 127538,
+      "forks": 16588
+    },
+    "ollama/ollama": {
+      "stars": 190511,
+      "forks": 19675
+    },
+    "n8n-io/n8n": {
+      "stars": 214467,
+      "forks": 61888
+    },
+    "open-webui/open-webui": {
+      "stars": 161360,
+      "forks": 23384
+    },
+    "D4Vinci/Scrapling": {
+      "stars": 109751,
+      "forks": 11575
+    },
+    "OpenHands/OpenHands": {
+      "stars": 95777,
+      "forks": 12877
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "stars": 148357,
+      "forks": 21907
+    },
+    "TauricResearch/TradingAgents": {
+      "stars": 126577,
+      "forks": 24156
+    },
+    "ruvnet/RuView": {
+      "stars": 107649,
+      "forks": 14022
+    },
+    "langgenius/dify": {
+      "stars": 163242,
+      "forks": 25871
+    },
+    "browser-use/browser-use": {
+      "stars": 123763,
+      "forks": 13881
+    },
+    "f/prompts.chat": {
+      "stars": 180228,
+      "forks": 22870
+    },
+    "PaddlePaddle/PaddleOCR": {
+      "stars": 94616,
+      "forks": 11831
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "stars": 63865,
+      "forks": 4605
+    },
+    "colbymchenry/codegraph": {
+      "stars": 80367,
+      "forks": 5368
+    },
+    "aaif-goose/goose": {
+      "stars": 57816,
+      "forks": 6794
+    },
+    "huggingface/transformers": {
+      "stars": 169965,
+      "forks": 35522
+    },
+    "EbookFoundation/free-programming-books": {
+      "stars": 403936,
+      "forks": 67362
+    },
+    "chopratejas/headroom": {
+      "stars": 82227,
+      "forks": 6524
+    },
+    "openclaw/openclaw": {
+      "stars": 396366,
+      "forks": 83236
+    },
+    "punkpeye/awesome-mcp-servers": {
+      "stars": 99309,
+      "forks": 23006
+    },
+    "ComposioHQ/awesome-claude-skills": {
+      "stars": 81807,
+      "forks": 10375
+    },
+    "bytedance/deer-flow": {
+      "stars": 86576,
+      "forks": 12285
+    },
+    "danny-avila/LibreChat": {
+      "stars": 48324,
+      "forks": 9973
+    },
+    "AstrBotDevs/AstrBot": {
+      "stars": 48531,
+      "forks": 3831
+    },
+    "HKUDS/nanobot": {
+      "stars": 50833,
+      "forks": 8828
+    },
+    "langchain-ai/langchain": {
+      "stars": 150911,
+      "forks": 25318
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "stars": 188575,
+      "forks": 45776
+    },
+    "anthropics/claude-code": {
+      "stars": 159518,
+      "forks": 24771
+    },
+    "langflow-ai/langflow": {
+      "stars": 157355,
+      "forks": 10505
+    },
+    "electron/electron": {
+      "stars": 124388,
+      "forks": 17975
+    },
+    "MemPalace/mempalace": {
+      "stars": 60983,
+      "forks": 7692
+    },
+    "Snailclimb/JavaGuide": {
+      "stars": 159909,
+      "forks": 46056
+    },
+    "Chalarangelo/30-seconds-of-code": {
+      "stars": 129769,
+      "forks": 12497
+    },
+    "HKUSTDial/DataMagic": {
+      "stars": 500,
+      "forks": 13
+    },
+    "AI-XiaoDao/ai-browser-mcp": {
+      "stars": 54,
+      "forks": 12
+    },
+    "BhavyaImpact/beginner-core-programming": {
+      "stars": 6,
+      "forks": 0
+    },
+    "CLYiX/CodePaidie": {
+      "stars": 47,
+      "forks": 6
+    },
+    "HMDSimDev/heartmorrow": {
+      "stars": 187,
+      "forks": 21
+    },
+    "fatonh/symfony-skills": {
+      "stars": 37,
+      "forks": 3
+    },
+    "ultraworkers/claw-code": {
+      "stars": 194372,
+      "forks": 106622
+    }
   }
 }
