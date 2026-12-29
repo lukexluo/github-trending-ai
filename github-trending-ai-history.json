@@ -49111,247 +49111,255 @@
   },
   "2026-12-29": {
     "morluto/rea": {
-      "stars": 514074,
-      "forks": 121821
+      "stars": 515526,
+      "forks": 122013
     },
     "EbookFoundation/free-programming-books": {
-      "stars": 404532,
-      "forks": 67444
+      "stars": 404568,
+      "forks": 67468
     },
     "openclaw/openclaw": {
-      "stars": 396996,
-      "forks": 83301
+      "stars": 397043,
+      "forks": 83303
     },
     "mattpocock/skills": {
-      "stars": 359410,
-      "forks": 30418
+      "stars": 360659,
+      "forks": 30522
     },
     "affaan-m/ECC": {
-      "stars": 331057,
-      "forks": 48195
+      "stars": 331692,
+      "forks": 48253
     },
     "NousResearch/hermes-agent": {
-      "stars": 276974,
-      "forks": 63711
+      "stars": 277445,
+      "forks": 63814
     },
     "anomalyco/opencode": {
-      "stars": 237275,
-      "forks": 32894
+      "stars": 237606,
+      "forks": 32952
     },
     "firecrawl/firecrawl": {
-      "stars": 225027,
-      "forks": 11740
+      "stars": 225491,
+      "forks": 11770
     },
     "DietrichGebert/ponytail": {
-      "stars": 221183,
-      "forks": 13159
+      "stars": 221823,
+      "forks": 13216
     },
     "n8n-io/n8n": {
-      "stars": 215861,
-      "forks": 62033
+      "stars": 215964,
+      "forks": 62039
     },
     "anthropics/skills": {
-      "stars": 213185,
-      "forks": 24861
+      "stars": 213491,
+      "forks": 24902
     },
     "ultraworkers/claw-code": {
-      "stars": 194006,
-      "forks": 106345
+      "stars": 194016,
+      "forks": 106311
     },
     "ollama/ollama": {
-      "stars": 191752,
-      "forks": 19969
+      "stars": 191861,
+      "forks": 19999
     },
     "Significant-Gravitas/AutoGPT": {
-      "stars": 188800,
-      "forks": 45750
+      "stars": 188823,
+      "forks": 45749
     },
     "f/prompts.chat": {
-      "stars": 181729,
-      "forks": 22971
+      "stars": 181790,
+      "forks": 22974
     },
     "msitarzewski/agency-agents": {
-      "stars": 178674,
-      "forks": 29212
+      "stars": 178954,
+      "forks": 29243
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "stars": 175725,
+      "forks": 18181
     },
     "huggingface/transformers": {
-      "stars": 170470,
-      "forks": 35648
+      "stars": 170500,
+      "forks": 35655
     },
     "Graphify-Labs/graphify": {
-      "stars": 166010,
-      "forks": 16064
+      "stars": 166454,
+      "forks": 16094
     },
     "farion1231/cc-switch": {
-      "stars": 164702,
-      "forks": 10661
+      "stars": 165006,
+      "forks": 10676
     },
     "langgenius/dify": {
-      "stars": 163883,
-      "forks": 26031
+      "stars": 163944,
+      "forks": 26050
     },
     "open-webui/open-webui": {
-      "stars": 162371,
-      "forks": 23520
+      "stars": 162459,
+      "forks": 23524
     },
     "anthropics/claude-code": {
-      "stars": 160819,
-      "forks": 24904
+      "stars": 160910,
+      "forks": 24910
     },
     "Snailclimb/JavaGuide": {
-      "stars": 160012,
-      "forks": 46027
+      "stars": 160041,
+      "forks": 46025
     },
     "langflow-ai/langflow": {
-      "stars": 157572,
-      "forks": 10567
+      "stars": 157584,
+      "forks": 10586
     },
     "Comfy-Org/ComfyUI": {
-      "stars": 153631,
-      "forks": 18564
+      "stars": 153803,
+      "forks": 18593
     },
     "langchain-ai/langchain": {
-      "stars": 151303,
-      "forks": 25409
+      "stars": 151332,
+      "forks": 25415
     },
     "harry0703/MoneyPrinterTurbo": {
-      "stars": 151175,
-      "forks": 24461
+      "stars": 151322,
+      "forks": 24480
     },
     "Shubhamsaboo/awesome-llm-apps": {
-      "stars": 149814,
-      "forks": 22140
+      "stars": 149913,
+      "forks": 22160
     },
     "VoltAgent/awesome-design-md": {
-      "stars": 147934,
-      "forks": 15718
+      "stars": 148715,
+      "forks": 15758
     },
     "garrytan/gstack": {
-      "stars": 146226,
-      "forks": 21569
+      "stars": 146401,
+      "forks": 21572
     },
     "ggml-org/llama.cpp": {
-      "stars": 141097,
-      "forks": 28045
+      "stars": 141205,
+      "forks": 28109
     },
     "openai/codex": {
-      "stars": 140439,
-      "forks": 22238
+      "stars": 140584,
+      "forks": 22271
     },
     "Leonxlnx/taste-skill": {
-      "stars": 134616,
-      "forks": 9160
+      "stars": 134999,
+      "forks": 9189
     },
     "earendil-works/pi": {
-      "stars": 130262,
-      "forks": 16965
-    },
-    "Chalarangelo/30-seconds-of-code": {
-      "stars": 129904,
-      "forks": 12503
-    },
-    "JuliusBrussee/caveman": {
-      "stars": 129238,
-      "forks": 7567
+      "stars": 130504,
+      "forks": 17015
     },
     "Panniantong/Agent-Reach": {
-      "stars": 128605,
-      "forks": 11600
+      "stars": 130146,
+      "forks": 11684
+    },
+    "Chalarangelo/30-seconds-of-code": {
+      "stars": 129909,
+      "forks": 12496
+    },
+    "JuliusBrussee/caveman": {
+      "stars": 129441,
+      "forks": 7583
     },
     "TauricResearch/TradingAgents": {
-      "stars": 127684,
-      "forks": 24305
+      "stars": 127850,
+      "forks": 24318
     },
     "addyosmani/agent-skills": {
-      "stars": 127194,
-      "forks": 13240
+      "stars": 127408,
+      "forks": 13258
     },
     "paperclipai/paperclip": {
-      "stars": 125024,
-      "forks": 20852
+      "stars": 125248,
+      "forks": 20873
     },
     "electron/electron": {
-      "stars": 124700,
-      "forks": 18027
+      "stars": 124703,
+      "forks": 18022
     },
     "browser-use/browser-use": {
-      "stars": 124597,
-      "forks": 14012
+      "stars": 124653,
+      "forks": 14025
     },
     "heygen-com/hyperframes": {
-      "stars": 115672,
-      "forks": 11144
+      "stars": 116314,
+      "forks": 11262
     },
     "D4Vinci/Scrapling": {
-      "stars": 110895,
-      "forks": 11714
+      "stars": 111001,
+      "forks": 11719
     },
     "ruvnet/RuView": {
-      "stars": 110713,
-      "forks": 14253
+      "stars": 110812,
+      "forks": 14262
+    },
+    "punkpeye/awesome-mcp-servers": {
+      "stars": 99725,
+      "forks": 24301
     },
     "cheaper-inference/OmniRoute": {
-      "stars": 97372,
-      "forks": 15624
+      "stars": 97708,
+      "forks": 15688
     },
     "diegosouzapw/OmniRoute": {
-      "stars": 97372,
-      "forks": 15624
+      "stars": 97708,
+      "forks": 15688
     },
     "OpenHands/OpenHands": {
-      "stars": 96611,
-      "forks": 13023
+      "stars": 96667,
+      "forks": 13038
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 95102,
-      "forks": 11858
+      "stars": 95157,
+      "forks": 11860
     },
     "career-ops-hq/career-ops": {
-      "stars": 91346,
-      "forks": 16449
+      "stars": 91583,
+      "forks": 16487
     },
     "bytedance/deer-flow": {
-      "stars": 87105,
-      "forks": 12469
+      "stars": 87454,
+      "forks": 12522
     },
     "chopratejas/headroom": {
-      "stars": 82712,
-      "forks": 6586
+      "stars": 82755,
+      "forks": 6591
     },
     "ComposioHQ/awesome-claude-skills": {
-      "stars": 82425,
-      "forks": 10627
+      "stars": 82466,
+      "forks": 10643
     },
     "colbymchenry/codegraph": {
-      "stars": 81377,
-      "forks": 5440
+      "stars": 81432,
+      "forks": 5447
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "stars": 64914,
-      "forks": 4620
+      "stars": 64961,
+      "forks": 4623
     },
     "MemPalace/mempalace": {
-      "stars": 61179,
-      "forks": 7723
+      "stars": 61189,
+      "forks": 7726
     },
     "aaif-goose/goose": {
-      "stars": 58329,
-      "forks": 6858
+      "stars": 58366,
+      "forks": 6862
     },
     "HKUDS/nanobot": {
-      "stars": 51056,
-      "forks": 8862
+      "stars": 51078,
+      "forks": 8868
     },
     "AstrBotDevs/AstrBot": {
-      "stars": 48947,
-      "forks": 3908
+      "stars": 48982,
+      "forks": 3923
     },
     "danny-avila/LibreChat": {
-      "stars": 48707,
-      "forks": 10039
+      "stars": 48743,
+      "forks": 10048
     },
     "HKUSTDial/DataMagic": {
-      "stars": 516,
+      "stars": 517,
       "forks": 15
     },
     "HMDSimDev/heartmorrow": {
